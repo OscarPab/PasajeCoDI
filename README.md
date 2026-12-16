@@ -2,7 +2,7 @@
 
 > Una pegatina con QR en cada combi, camión o mototaxi. El pasajero paga desde la app de su banco y **el chofer ve el pago al instante**; el dueño ve el corte del día. Construido con la API de **[pey](https://pey.mx)** para el Hackatón México 2026.
 
-**Demo:** <https://pasajecodi.liminalcoded.com> · cuenta de prueba: `demo@pasajecodi.test` / `Demo2026!` (datos ficticios)
+**Demo:** <https://pasajecodi.liminalcoded.com> · usuarios de prueba abajo (contraseña `Demo2026!`)
 
 ---
 
@@ -43,11 +43,23 @@ Si el webhook no llega, la pantalla del chofer consulta cada 3 s, así que el av
 
 ## Cómo la usa la gente
 
-**Cooperativa o dueño:** crea su cuenta (o entra con Google) → registra su CLABE en *Mi cuenta* → agrega sus unidades → imprime y pega la pegatina → manda a cada chofer el enlace de su unidad.
+**Cooperativa o dueño:** crea su cuenta (o entra con Google) → (en producción) registra su CLABE en *Mi cuenta* → agrega sus unidades → imprime y pega la pegatina → manda a cada chofer el enlace de su unidad.
 
 **Chofer:** abre su enlace una vez, activa el sonido y deja la pantalla abierta.
 
 **Pasajero:** abre la app de su banco, elige CoDi y escanea la pegatina.
+
+## Usuarios de prueba
+
+Todos con la contraseña **`Demo2026!`** (datos ficticios; se crean con `php app/migrate.php` si `demo_accounts` es `true`).
+
+| Correo | Qué trae |
+|---|---|
+| `demo@pasajecodi.test` | 4 unidades con boletos de ejemplo (hoy y últimos 7 días) |
+| `cooperativa@pasajecodi.test` | Cuenta vacía: da de alta tu unidad y graba el pago en vivo |
+| `prueba2@pasajecodi.test`, `prueba3@pasajecodi.test` | Cuentas vacías extra (para probar que cada cuenta ve solo lo suyo) |
+
+**No hace falta registrar CLABE en el hackatón.** El alta de una CLABE en pey tarda en activarse, así que con `codi_test_amount` activo los pagos llegan a la cuenta de pruebas de la llave y cada uno se cobra por $0.01. En producción, cada cooperativa registra su CLABE en *Mi cuenta* y el dinero le llega directo.
 
 ## Instalación local (Docker)
 

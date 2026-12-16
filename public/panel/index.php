@@ -23,8 +23,8 @@ page_head('Resumen', 'panel', $u);
 <?php if (!$units): ?>
   <div class="card center reveal"><h2>Empieza dando de alta tu primera unidad</h2><p class="muted">Pon el nombre, la ruta y la tarifa. Te damos su pegatina con QR para imprimir.</p><a class="btn" href="unidades.php?nuevo=1">Agregar mi primera unidad</a></div>
 <?php else: ?>
-<?php if (($u['pey_bank_status'] ?? '') !== 'ACTIVE'): ?><p class="notice">Aún no registras tu CLABE: los pasajes CoDi caen en la cuenta de demostración. <a href="cuenta.php">Registrar mi CLABE</a></p><?php endif; ?>
-<?php if (cfg('codi_test_amount')): ?><p class="notice">🧪 Modo de pruebas del hackatón: cada pago CoDi se cobra por <?= e(money(cfg('codi_test_amount'))) ?>; el pasaje real se registra en cada boleto.</p><?php endif; ?>
+<?php if (($u['pey_bank_status'] ?? '') !== 'ACTIVE' && !cfg('codi_test_amount')): ?><p class="notice">Aún no registras tu CLABE. <a href="cuenta.php">Registrar mi CLABE</a></p><?php endif; ?>
+<?php if (cfg('codi_test_amount')): ?><p class="notice">🧪 Modo de pruebas del hackatón: no necesitas registrar tu CLABE; los pagos CoDi llegan a la cuenta de pruebas y cada uno se cobra por <?= e(money(cfg('codi_test_amount'))) ?>. El pasaje real se registra en cada boleto.</p><?php endif; ?>
 <section class="grid kpis">
   <div class="card kpi tilt reveal"><small>Pasajes hoy</small><b><?= (int)$s['n'] ?></b><span class="tiny muted">ayer: <?= (int)$ayer['n'] ?></span></div>
   <div class="card kpi ok tilt reveal"><small>Recaudo de hoy</small><b><?= e(money($s['total'])) ?></b><span class="tiny muted">ayer: <?= e(money($ayer['total'])) ?></span></div>
