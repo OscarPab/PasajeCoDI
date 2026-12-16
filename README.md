@@ -98,8 +98,8 @@ Contraseñas con `password_hash`, sesiones `HttpOnly`/`SameSite`, CSRF, consulta
 
 ## Créditos
 
-- Hackatón México 2026 · equipo «5 chiles» · API de pagos: [pey](https://pey.mx) · CoDi (Banxico).
-- **Con apoyo técnico de [liminalcoded.com](https://liminalcoded.com).**
+- Hackatón México 2026 · autor: Oscar Pablo Morales Zuñiga · API de pagos: [pey](https://pey.mx) · CoDi (Banxico).
+- **Autor:** Oscar Pablo Morales Zuñiga. [liminalcoded.com](https://liminalcoded.com) es mi host de código, donde está alojado este proyecto.
 - QR en el navegador: [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT).
 
 Licencia MIT.

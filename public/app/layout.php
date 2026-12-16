@@ -15,7 +15,7 @@ function page_head(string $title, string $active = '', ?array $user = null, bool
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title><?= e($title) ?> · <?= e($name) ?></title>
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#151515">
 <?php if ($noindex): ?><meta name="robots" content="noindex"><?php endif; ?>
 <link rel="icon" href="<?= e(base_url('assets/img/icon-192.png')) ?>">
 <?php if ($user): ?><meta name="csrf" content="<?= e(csrf_token()) ?>"><?php endif; ?>
@@ -24,11 +24,14 @@ function page_head(string $title, string $active = '', ?array $user = null, bool
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="<?= e($name) ?>">
 <link rel="stylesheet" href="<?= e(base_url(asset('assets/css/app.css'))) ?>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap">
 <link rel="stylesheet" href="<?= e(base_url(asset('assets/css/fx.css'))) ?>">
+<link rel="stylesheet" href="<?= e(base_url(asset('assets/css/pixel.css'))) ?>">
 </head>
 <body class="<?= $user ? 'in-app' : 'public' ?>">
 <header class="top">
-  <a class="brand" href="<?= e(base_url($user ? 'panel/' : '')) ?>"><span class="logo" aria-hidden="true">🚌</span><b><?= e($name) ?></b></a>
+  <a class="brand" href="<?= e(base_url($user ? 'panel/' : '')) ?>"><span class="logo" aria-hidden="true"><svg viewBox="0 0 16 10" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="1" width="1" height="1" fill="#151515"/><rect x="4" y="1" width="1" height="1" fill="#151515"/><rect x="5" y="1" width="1" height="1" fill="#151515"/><rect x="6" y="1" width="1" height="1" fill="#151515"/><rect x="7" y="1" width="1" height="1" fill="#151515"/><rect x="8" y="1" width="1" height="1" fill="#151515"/><rect x="9" y="1" width="1" height="1" fill="#151515"/><rect x="10" y="1" width="1" height="1" fill="#151515"/><rect x="11" y="1" width="1" height="1" fill="#151515"/><rect x="12" y="1" width="1" height="1" fill="#151515"/><rect x="2" y="2" width="1" height="1" fill="#151515"/><rect x="3" y="2" width="1" height="1" fill="#ffffff"/><rect x="4" y="2" width="1" height="1" fill="#ffffff"/><rect x="5" y="2" width="1" height="1" fill="#ffffff"/><rect x="6" y="2" width="1" height="1" fill="#ffffff"/><rect x="7" y="2" width="1" height="1" fill="#ffffff"/><rect x="8" y="2" width="1" height="1" fill="#ffffff"/><rect x="9" y="2" width="1" height="1" fill="#ffffff"/><rect x="10" y="2" width="1" height="1" fill="#ffffff"/><rect x="11" y="2" width="1" height="1" fill="#ffffff"/><rect x="12" y="2" width="1" height="1" fill="#ffffff"/><rect x="13" y="2" width="1" height="1" fill="#151515"/><rect x="2" y="3" width="1" height="1" fill="#151515"/><rect x="3" y="3" width="1" height="1" fill="#ffffff"/><rect x="4" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="5" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="6" y="3" width="1" height="1" fill="#ffffff"/><rect x="7" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="8" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="9" y="3" width="1" height="1" fill="#ffffff"/><rect x="10" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="11" y="3" width="1" height="1" fill="#8fd3ff"/><rect x="12" y="3" width="1" height="1" fill="#ffffff"/><rect x="13" y="3" width="1" height="1" fill="#151515"/><rect x="2" y="4" width="1" height="1" fill="#151515"/><rect x="3" y="4" width="1" height="1" fill="#ffffff"/><rect x="4" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="5" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="6" y="4" width="1" height="1" fill="#ffffff"/><rect x="7" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="8" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="9" y="4" width="1" height="1" fill="#ffffff"/><rect x="10" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="11" y="4" width="1" height="1" fill="#8fd3ff"/><rect x="12" y="4" width="1" height="1" fill="#ffffff"/><rect x="13" y="4" width="1" height="1" fill="#151515"/><rect x="2" y="5" width="1" height="1" fill="#151515"/><rect x="3" y="5" width="1" height="1" fill="#ffffff"/><rect x="4" y="5" width="1" height="1" fill="#ffffff"/><rect x="5" y="5" width="1" height="1" fill="#ffffff"/><rect x="6" y="5" width="1" height="1" fill="#ffffff"/><rect x="7" y="5" width="1" height="1" fill="#ffffff"/><rect x="8" y="5" width="1" height="1" fill="#ffffff"/><rect x="9" y="5" width="1" height="1" fill="#ffffff"/><rect x="10" y="5" width="1" height="1" fill="#ffffff"/><rect x="11" y="5" width="1" height="1" fill="#ffffff"/><rect x="12" y="5" width="1" height="1" fill="#ffffff"/><rect x="13" y="5" width="1" height="1" fill="#151515"/><rect x="14" y="5" width="1" height="1" fill="#ffd23f"/><rect x="2" y="6" width="1" height="1" fill="#151515"/><rect x="3" y="6" width="1" height="1" fill="#ff6a13"/><rect x="4" y="6" width="1" height="1" fill="#ff6a13"/><rect x="5" y="6" width="1" height="1" fill="#ff6a13"/><rect x="6" y="6" width="1" height="1" fill="#ff6a13"/><rect x="7" y="6" width="1" height="1" fill="#ff6a13"/><rect x="8" y="6" width="1" height="1" fill="#ff6a13"/><rect x="9" y="6" width="1" height="1" fill="#ff6a13"/><rect x="10" y="6" width="1" height="1" fill="#ff6a13"/><rect x="11" y="6" width="1" height="1" fill="#ff6a13"/><rect x="12" y="6" width="1" height="1" fill="#ff6a13"/><rect x="13" y="6" width="1" height="1" fill="#151515"/><rect x="2" y="7" width="1" height="1" fill="#151515"/><rect x="3" y="7" width="1" height="1" fill="#151515"/><rect x="4" y="7" width="1" height="1" fill="#151515"/><rect x="5" y="7" width="1" height="1" fill="#151515"/><rect x="6" y="7" width="1" height="1" fill="#151515"/><rect x="7" y="7" width="1" height="1" fill="#151515"/><rect x="8" y="7" width="1" height="1" fill="#151515"/><rect x="9" y="7" width="1" height="1" fill="#151515"/><rect x="10" y="7" width="1" height="1" fill="#151515"/><rect x="11" y="7" width="1" height="1" fill="#151515"/><rect x="12" y="7" width="1" height="1" fill="#151515"/><rect x="13" y="7" width="1" height="1" fill="#151515"/><rect x="3" y="8" width="1" height="1" fill="#8fd3ff"/><rect x="4" y="8" width="1" height="1" fill="#8fd3ff"/><rect x="11" y="8" width="1" height="1" fill="#8fd3ff"/><rect x="12" y="8" width="1" height="1" fill="#8fd3ff"/><rect x="3" y="9" width="1" height="1" fill="#8fd3ff"/><rect x="4" y="9" width="1" height="1" fill="#8fd3ff"/><rect x="11" y="9" width="1" height="1" fill="#8fd3ff"/><rect x="12" y="9" width="1" height="1" fill="#8fd3ff"/></svg></span><b><?= e($name) ?></b></a>
   <?php if ($user): ?>
   <nav class="nav" aria-label="Principal">
     <?php foreach (nav_items() as $k => [$href, $ico, $lbl]): ?><a href="<?= e(base_url($href)) ?>" class="<?= $active === $k ? 'on' : '' ?>"><?= e($lbl) ?></a><?php endforeach; ?>
@@ -45,9 +48,10 @@ function page_head(string $title, string $active = '', ?array $user = null, bool
 function page_foot(): void
 {
     ?></main>
+<canvas class="pixscene strip" data-mode="strip" aria-hidden="true"></canvas>
 <footer class="foot">
   <p><b><?= e(app_name()) ?></b> · Paga tu pasaje con CoDi · pagos con <a href="https://pey.mx" target="_blank" rel="noopener">pey</a>.</p>
-  <p>Con apoyo técnico de <a href="https://liminalcoded.com" target="_blank" rel="noopener">liminalcoded.com</a> · Hackatón México 2026</p>
+  <p>Alojado en <a href="https://liminalcoded.com" target="_blank" rel="noopener">liminalcoded.com</a>, mi host de código · Hackatón México 2026</p>
 </footer>
 <?php if (current_user()): ?>
 <nav class="tabbar" aria-label="Menú"><?php foreach (nav_items() as $k => [$href, $ico, $lbl]): ?><a href="<?= e(base_url($href)) ?>" class="<?= ($GLOBALS['NAV_ACTIVE'] ?? '') === $k ? 'on' : '' ?>"><span class="i"><?= $ico ?></span><?= e($lbl) ?></a><?php endforeach; ?></nav>
@@ -55,6 +59,7 @@ function page_foot(): void
 <div class="install" id="install"><span>Instala <?= e(app_name()) ?> en tu pantalla de inicio</span><button class="go" type="button">Instalar</button><button class="no" type="button" aria-label="Cerrar">✕</button></div>
 <script src="<?= e(base_url(asset('assets/js/app.js'))) ?>"></script>
 <script src="<?= e(base_url(asset('assets/js/fx.js'))) ?>"></script>
+<script src="<?= e(base_url(asset('assets/js/pixel.js'))) ?>"></script>
 </body>
 </html>
 <?php

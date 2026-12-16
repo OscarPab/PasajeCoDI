@@ -1,0 +1,75 @@
+/* ===== Pasaje CoDi · tema minimalista pixel art (papel, tinta y naranja de línea de metro) ===== */
+:root{--g:#151515;--g2:#000;--g3:#ffe6d4;--ink:#151515;--muted:#6b6558;--line:#d9d2bf;--bg:#f7f4ec;--card:#fffdf7;--amber:#ff6a13;--ac:#ff6a13;
+  --okbg:#e3f5d0;--ok:#2b6a00;--warnbg:#fff0c2;--warn:#7a4f00;--redbg:#ffd9d2;--red:#a11a00;--r:0;--sh:none;--px:Silkscreen,"Press Start 2P",ui-monospace,Consolas,monospace}
+body{background:var(--bg);font-family:ui-monospace,"Cascadia Mono","SF Mono",Consolas,monospace;letter-spacing:-.01em}
+h1,h2,h3,.brand b,.btn,.tab,.nav a,.chip,.kpi small,.tabbar a,.stk{font-family:var(--px);letter-spacing:0;text-transform:none}
+h1{font-size:2rem;line-height:1.15}h2{font-size:1.25rem}h3{font-size:1rem}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{color:var(--ac)}
+.top{background:var(--bg);backdrop-filter:none;border-bottom:3px solid var(--ink)}
+.brand{gap:10px}.brand b{font-size:1.05rem}
+.brand .logo{background:none;box-shadow:none;width:auto;height:auto;border-radius:0}
+.brand .logo svg{width:40px;height:25px;image-rendering:pixelated;display:block}
+.brand:hover .logo{transform:translateX(4px)}
+.nav a{border-radius:0;font-size:.78rem;padding:8px 10px;border:2px solid transparent}
+.nav a.on,.nav a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nav a.btn{color:var(--bg)}
+.btn{border-radius:0;background:var(--ink);color:var(--bg);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ac);font-size:.8rem;min-height:46px;text-transform:uppercase}
+.btn:hover{background:var(--ink);transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ac)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ac)}
+.btn.ghost{background:var(--card);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--line)}
+.btn.ghost:hover{background:var(--g3)}
+.btn.sm{min-height:38px;font-size:.7rem;padding:9px 12px;border-radius:0}
+.card,.row,.demo-box,.notice{border-radius:0}
+.card{background:var(--card);border:2px solid var(--ink);box-shadow:none}
+.card.tilt:hover,.row:hover{box-shadow:4px 4px 0 var(--ac);transform:translate(-2px,-2px)}
+.tilt{transform:none!important}
+.row{border:2px solid var(--ink);background:var(--card)}
+.row .amt,.kpi b,.pay .amount,.stk-fare{font-family:var(--px)}
+.kpi b{font-size:1.6rem;letter-spacing:-.04em}
+.kpi small{font-size:.62rem;text-transform:uppercase}
+.kpi.ok{border-color:var(--ink);background:var(--okbg)}
+.chip{border-radius:0;border:2px solid var(--ink);font-size:.62rem;padding:3px 8px;background:var(--card);color:var(--ink)}
+.chip.ok{background:var(--okbg);color:var(--ok)}.chip.warn{background:var(--warnbg);color:var(--warn)}.chip.bad{background:var(--redbg);color:var(--red)}.chip.mute{background:var(--line)}
+.in{border-radius:0;border:2px solid var(--ink);background:#fff;font-family:inherit}.in:focus{outline:3px solid var(--ac);outline-offset:0}
+.f span{font-family:var(--px);font-size:.66rem;text-transform:uppercase}
+.notice{border:2px solid var(--ink);background:var(--warnbg);color:var(--ink)}.notice.ok{background:var(--okbg)}.notice.err{background:var(--redbg)}
+.tabs .tab{border-radius:0;border:2px solid var(--ink)}.tab.on{background:var(--ink);color:var(--bg)}
+.bar{border-radius:0;border:2px solid var(--ink);background:#fff}.bar i{background:repeating-linear-gradient(90deg,var(--ac) 0 8px,#ff9a55 8px 10px);border-radius:0}
+.spark i{border-radius:0;background:var(--ink);box-shadow:inset 0 4px 0 var(--ac)}
+.toast{border-radius:0;background:var(--ink);border:2px solid var(--ac);font-family:var(--px);font-size:.8rem}
+.foot{border-top:3px solid var(--ink);background:var(--bg);color:var(--muted)}
+.demo-box{border:2px dashed var(--ink);background:var(--card)}
+.codi-qr svg,.qrbox svg{border-radius:0;border:2px solid var(--ink)}
+.install{border-radius:0;border:2px solid var(--ac);background:var(--ink)}.install button{border-radius:0}
+.tabbar{background:var(--bg);border-top:3px solid var(--ink);backdrop-filter:none}
+.tabbar a{border-radius:0;font-size:.55rem}.tabbar a.on{background:var(--ink);color:var(--bg)}
+.reveal,.reveal-l,.reveal-r{transition:opacity .5s steps(5),transform .5s steps(5)}
+.btn .ripple{display:none}
+table.t{border-collapse:collapse;width:100%}table.t th,table.t td{border:2px solid var(--ink);padding:10px;text-align:left}table.t th{background:var(--ink);color:var(--bg);font-family:var(--px);font-size:.7rem}
+/* --- pantalla de chofer y pegatina --- */
+body.driver{background:#151515;color:#f7f4ec}
+.drv-flash{border-radius:0;border:3px solid #f7f4ec;background:#151515}
+.drv-flash.hit{background:#1c3d00;border-color:var(--ac);animation:blink .4s steps(2) 3}
+.drv-flash .n{font-family:var(--px);font-size:4.4rem}.drv-flash .ok{font-family:var(--px);color:var(--ac);font-size:1.6rem}
+.drv-list li{border-radius:0;border:2px solid #f7f4ec;background:#151515}.drv-list li.new{background:var(--ac);color:#151515}
+@keyframes blink{50%{background:var(--ac)}}
+.sticker{border-radius:0;border:5px solid var(--ink)}
+.sticker .fare{color:var(--ink);font-family:var(--px);font-size:3.4rem}
+/* --- portada --- */
+.px-hero{padding:30px 0 6px}
+.px-tag{font-family:var(--px);font-size:.7rem;color:var(--ac);letter-spacing:.08em;margin:0 0 12px}
+.px-title{font-size:clamp(1.9rem,6vw,3.6rem);margin:0 0 14px;line-height:1.05}
+.px-title em{font-style:normal;background:var(--ac);color:var(--ink);padding:0 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.px-lead{max-width:640px;font-size:1.05rem;color:var(--muted)}
+.pixscene{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;background:var(--bg);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);margin:26px 0 8px}
+.pixscene.strip{margin:26px 0 0;border-bottom:0}
+.px-steps{display:grid;gap:0;border:2px solid var(--ink);background:var(--card)}
+.px-step{display:grid;grid-template-columns:70px 1fr;gap:14px;padding:16px;border-bottom:2px solid var(--ink);align-items:start}
+.px-step:last-child{border-bottom:0}
+.px-step .no{font-family:var(--px);font-size:1.8rem;color:var(--ac)}
+.px-step b{font-family:var(--px);font-size:.95rem;display:block;margin-bottom:4px}
+.px-step span{color:var(--muted)}
+.px-three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:820px){.px-three{grid-template-columns:1fr}.px-step{grid-template-columns:48px 1fr}}
+.px-h{border:0!important;background:none!important;padding:0!important;box-shadow:none!important;margin-bottom:12px}
+html,body{overflow-x:hidden}.px-hero,.px-lead{max-width:100%}.pixscene{max-width:100%}

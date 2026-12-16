@@ -1,5 +1,5 @@
 // Service worker: la app abre al instante y muestra una pantalla sin conexión; los datos siempre vienen de la red.
-const V = 'pwa-v1', SHELL = ['/offline.html', '/assets/css/app.css', '/assets/css/fx.css', '/assets/js/app.js', '/assets/js/fx.js', '/assets/js/qr.js', '/assets/img/icon-192.png'];
+const V = 'pixel-v1', SHELL = ['/offline.html', '/assets/css/app.css', '/assets/css/fx.css', '/assets/js/app.js', '/assets/js/fx.js', '/assets/js/qr.js', '/assets/css/pixel.css', '/assets/js/pixel.js', '/assets/img/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
