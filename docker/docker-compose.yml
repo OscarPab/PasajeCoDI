@@ -1,0 +1,22 @@
+# Entorno local.  Uso (desde la raíz del repo):
+#   copia config.example.php a config.php (db: host "db", name/user/pass "pasajecodi")
+#   docker compose -f docker/docker-compose.yml up -d --build
+#   docker compose -f docker/docker-compose.yml exec web php app/migrate.php
+#   → abre http://localhost:8082
+name: pasajecodi
+services:
+  web:
+    build: .
+    ports: ["8082:80"]
+    volumes:
+      - ../public:/var/www/html
+      - ../config.php:/var/www/config.php:ro
+    depends_on: [db]
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: pasajecodi
+      MYSQL_USER: pasajecodi
+      MYSQL_PASSWORD: pasajecodi_local
+      MYSQL_ROOT_PASSWORD: root_local
+    ports: ["3309:3306"]
